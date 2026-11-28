@@ -51,8 +51,9 @@
       "trending_url": "https://raw.githubusercontent.com/th3fouad1/xuper-data/refs/heads/main/trending.json"
     },
     "legal": {
-      "privacy_policy_url": "https://sites.google.com/view/magistvprivacy",
-      "contact_email": "contact@magistv.app",
+      "privacy_policy_url": "https://sites.google.com/view/magisstudio-tvapp/home",
+      "terms_url": "https://sites.google.com/view/magistv-terms/home",
+      "contact_email": "contact@magisappstudio.com",
       "share_message": "Get unlimited movies & series for free on Magis TV! Download now: https://play.google.com/store/apps/details?id=magis.tv.app.studio"
     }
   }
